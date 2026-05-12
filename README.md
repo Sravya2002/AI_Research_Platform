@@ -357,9 +357,8 @@ streamlit run apps/main.py
 - What are the key risks?
 
 ## Research Queries
-- Analyze AI trends discussed in the document
 - Generate detailed research report
-- Analyze healthcare recommendations
+
 
 ---
 
