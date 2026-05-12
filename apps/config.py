@@ -1,0 +1,28 @@
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+AZURE_OPENAI_API_KEY = os.getenv(
+    "AZURE_OPENAI_API_KEY"
+)
+
+AZURE_OPENAI_ENDPOINT = os.getenv(
+    "AZURE_OPENAI_ENDPOINT"
+)
+
+AZURE_OPENAI_API_VERSION = os.getenv(
+    "AZURE_OPENAI_API_VERSION"
+)
+
+AZURE_OPENAI_CHAT_DEPLOYMENT = os.getenv(
+    "AZURE_OPENAI_CHAT_DEPLOYMENT"
+)
+
+AZURE_DOC_INTELLIGENCE_ENDPOINT = os.getenv(
+    "AZURE_DOC_INTELLIGENCE_ENDPOINT"
+)
+
+AZURE_DOC_INTELLIGENCE_KEY = os.getenv(
+    "AZURE_DOC_INTELLIGENCE_KEY"
+)

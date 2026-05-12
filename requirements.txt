@@ -1,0 +1,15 @@
+langchain
+langgraph
+openai
+chromadb
+streamlit
+fastapi
+uvicorn
+python-dotenv
+pypdf
+python-docx
+azure-ai-formrecognizer
+azure-core
+langchain-openai
+langchain-community
+tiktoken
